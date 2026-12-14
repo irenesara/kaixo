@@ -11,6 +11,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <title>Kaixo: Aprende euskera desde el español</title>
 <link rel="canonical" href="https://irenesara.github.io/kaixo/">
+<meta name="color-scheme" content="light dark">
+<meta name="darkreader-lock">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf6">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121a16">
 <meta name="mobile-web-app-capable" content="yes">
@@ -316,6 +318,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 
 <script>
+const KAIXO_VERSION='1.2 · 14 dic 2026'; /* súbelo cada vez que cambies la web */
 /* ================== CONTENIDO ================== */
 const EM={'Kaixo':'👋','Agur':'🚶','Egun on':'☀️','Arratsalde on':'🌇','Gabon':'🌙','Eskerrik asko':'🙏','Ez horregatik':'😊','Mesedez':'🤲','Bai':'✅','Ez':'❌','Zer moduz?':'🙂','Ondo':'👍','Oso ondo':'🤩','Gaizki':'👎','Gero arte':'⏳','Bihar arte':'📅','Ni':'🙋','Zu':'🫵','Izena':'🏷️','Ikaslea naiz':'🎒','Bilbokoa naiz':'🏙️','Madrilgoa naiz':'🏛️','Euskara ikasten ari naiz':'📚','Ni ere bai':'🤝','Nongoa zara?':'🗺️','Nor zara zu?':'❓','Bat':'1️⃣','Bi':'2️⃣','Hiru':'3️⃣','Lau':'4️⃣','Bost':'5️⃣','Sei':'6️⃣','Zazpi':'7️⃣','Zortzi':'8️⃣','Bederatzi':'9️⃣','Hamar':'🔟','Kafe bat, mesedez':'☕','Uda':'🏖️','Negua':'❄️','Udaberria':'🌸','Udazkena':'🍂','Urtaroa':'🗓️','Eguzkia dago':'☀️','Euria ari du':'🌧️','Elurra ari du':'🌨️','Txirimiri':'🌦️','Aterkia':'☂️','Bero egiten du':'🥵','Hotz egiten du':'🥶','Haizea dabil':'💨','Hodeitsu dago':'☁️','Lainoa dago':'🌫️','Animalia':'🐾','Txakurra':'🐶','Katua':'🐱','Txoria':'🐦','Arraina':'🐟','Untxia':'🐰','Sagua':'🐭','Behia':'🐄','Ardia':'🐑','Zaldia':'🐴','Txerria':'🐷','Oiloa':'🐔','Baserria':'🏡','Handia':'🐘','Txikia':'🐜','Janaria':'🍽️','Ogia':'🍞','Ura':'💧','Esnea':'🥛','Gazta':'🧀','Arrautza':'🥚','Fruta':'🍇','Sagarra':'🍎','Laranja':'🍊','Platanoa':'🍌','Sagardoa':'🍏','Txuleta':'🥩','Intxaurrak':'🌰','Sagardotegia':'🛢️','Lana':'💼','Irakaslea':'🧑‍🏫','Medikua':'🩺','Erizaina':'💊','Sukaldaria':'🧑‍🍳','Dendaria':'🛍️','Tabernaria':'☕','Nekazaria':'🚜','Arrantzalea':'🎣','Ingeniaria':'👷','Bulegoa':'🏢','Ospitalea':'🏥','Eskola':'🏫','Jatetxea':'🍴','Denda':'🏪','Kirola':'🏅','Futbola':'⚽','Saskibaloia':'🏀','Igeri egiten dut':'🏊','Korrika egiten dut':'🏃','Mendira joaten naiz':'⛰️','Euskal pilota':'🥎','Pilotalekua':'🧱','Pilotaria':'🙌','Eskuz':'✋','Pala':'🏓','Zesta-punta':'🧺','Herri kirolak':'💪','Harria':'🪨','Harri-jasotzailea':'🏋️','Aizkolaria':'🪓','Sokatira':'🪢','Estropadak':'🚣','Txapelketa':'🏆','Txapelduna':'🥇','Koadrila':'👯','Lagunak':'🧑‍🤝‍🧑','Kalea':'🛣️','Taberna':'🍻','Pintxoa':'🍢','Gilda':'🌶️','Patata-tortilla':'🥔','Bakailaoa':'🐟','Zuritoa':'🍺','Txakolina':'🥂','Kalimotxoa':'🍷','Mostoa':'🍇','Ardo beltza':'🍷','Ardo zuria':'🥂','Marmitakoa':'🍲','Hegaluzea':'🐟','Patatak':'🥔','Lehiaketa':'🏆','Tipula':'🧅','Topa!':'🥂','Kolorea':'🎨','Gorria':'🟥','Urdina':'🟦','Berdea':'🟩','Horia':'🟨','Zuria':'⬜','Beltza':'⬛','Arrosa':'🩷','Morea':'🟪','Marroia':'🟫','Grisa':'🩶','Ostadarra':'🌈','Sagar gorria':'🍎','Txakur beltza':'🐕‍🦺','Itsasoa urdina da':'🌊','Mendiak berdeak dira':'⛰️','Familia':'👨‍👩‍👧‍👦','Ama':'👩','Aita':'👨','Gurasoak':'👫','Anaia':'👦','Ahizpa':'👧','Arreba':'👧','Amona':'👵','Aitona':'👴','Izeba':'👩‍🦰','Osaba':'🧔','Lehengusua':'🧒','Semea':'👶','Alaba':'👧','Argazkia':'📷','Arropa':'👕','Kamiseta':'👕','Alkandora':'👔','Galtzak':'👖','Gona':'👗','Soinekoa':'👗','Txapela':'🧢','Berokia':'🧥','Jertsea':'🧶','Bufanda':'🧣','Eskularruak':'🧤','Zapatak':'👞','Zapatilak':'👟','Botak':'🥾','Galtzerdiak':'🧦','Jaiak':'🎉','Zapia':'🟥','Erosi':'🛍️','Garestia da':'💸','Merkea da':'🪙','Euro bat':'💶','Azoka':'🧺','Tomateak':'🍅','Gernikako piperrak':'🫑','Kilo bat sagar':'🍎','Ehun':'💯','Aurpegia':'🙂','Begiak':'👀','Sudurra':'👃','Ahoa':'👄','Belarriak':'👂','Hortzak':'🦷','Gorputza':'🧍','Burua':'👤','Besoa':'💪','Eskua':'✋','Hanka':'🦵','Oina':'🦶','Ilea':'💇','Gaixorik nago':'🤒','Medikura noa':'🩺','Sukarra':'🌡️','Ohea':'🛏️'};
 const I=(eu,es,tip)=>({t:'intro',eu,es,tip});
@@ -2140,7 +2143,8 @@ function renderHome(){
      <p style="font-size:12px">Sin cuentas, sin anuncios y sin rastreadores. Tu progreso se guarda solo en este dispositivo.</p>
      <div class="foot-links"><button class="link-btn" id="shareBtn">Compartir Kaixo</button>
      <a href="privacidad.html">Privacidad</a>
-     <button class="link-btn" id="resetBtn">Borrar mi progreso</button></div></div>`;
+     <button class="link-btn" id="resetBtn">Borrar mi progreso</button></div>
+     <p style="font-size:11px;margin-top:6px">Versión ${KAIXO_VERSION}</p></div>`;
   $('#home').innerHTML=h;
   document.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>{
     const idx=ALL.findIndex(x=>x.id===b.dataset.lesson);
